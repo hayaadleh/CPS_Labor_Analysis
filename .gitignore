@@ -1,0 +1,17 @@
+.Rproj.user
+.Rhistory
+.Rdata
+.httr-oauth
+.DS_Store
+.quarto
+data/
+*.rds
+*.csv
+.Rproj.user
+cps_00020*
+data/
+*.rds
+cps_00020*
+cps_00020*
+cps_00021*
+*.dat.gz
